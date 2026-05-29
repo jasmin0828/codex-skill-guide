@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Skill 使用指南"
+  short_description: "帮助用户理解、安装、调用和创建 Codex Skills。"
+  default_prompt: "帮我用 Codex Skill 使用指南，判断这个任务适合安装、调用还是创建 Skill。"
